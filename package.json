@@ -1,0 +1,8 @@
+{
+  "name": "library-legends-no-npm",
+  "version": "1.0.0",
+  "description": "Library Legends Render no dependency demo",
+  "main": "server.js",
+  "scripts": {"start":"node server.js"},
+  "engines": {"node":"22.x"}
+}
